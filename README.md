@@ -1,5 +1,7 @@
 # Amuzgo–Spanish Lexical Corpus (Xochistlahuaca variant)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25172988.svg)](https://doi.org/10.5281/zenodo.25172988)
+
 Code and documentation for the article:
 
 > Casarrubias Chautla, S., Ochoa Zezzatti, A., & Arana Llanes, J. Y. *Construction of an Amuzgo–Spanish Lexical Corpus for Natural Language Processing Applications*. International Journal of Combinatorial Optimization Problems and Informatics (IJCOPI). [Volume, pages and DOI to be added upon publication]
