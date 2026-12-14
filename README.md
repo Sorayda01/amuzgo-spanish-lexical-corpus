@@ -2,7 +2,7 @@
 
 Code and documentation for the article:
 
-> Casarrubias Chautla, S., Ochoa Zezzatti, A., \\\& Arana Llanes, J. Y. \\\*Construction of an Amuzgo–Spanish Lexical Corpus for Natural Language Processing Applications\\\*. International Journal of Combinatorial Optimization Problems and Informatics (IJCOPI). \\\[Volume, pages and DOI to be added upon publication]
+> Casarrubias Chautla, S., Ochoa Zezzatti, A., & Arana Llanes, J. Y. *Construction of an Amuzgo–Spanish Lexical Corpus for Natural Language Processing Applications*. International Journal of Combinatorial Optimization Problems and Informatics (IJCOPI). [Volume, pages and DOI to be added upon publication]
 
 This repository contains the Python code used to clean, normalise, structure, analyse and evaluate a bilingual Amuzgo–Spanish lexical corpus of 1822 entries for the Xochistlahuaca, Guerrero variant (ñomndaa), derived from the bilingual dictionary published by the Instituto Nacional de Lenguas Indígenas (INALI).
 
@@ -10,7 +10,7 @@ This repository contains the Python code used to clean, normalise, structure, an
 
 |File|Description|
 |-|-|
-|`Amuzgo\_NLP\_corpus.ipynb`|Jupyter/Google Colab notebook with the full pipeline: integrity filters, Unicode NFC normalisation, category normalisation, export to CSV and JSONL, descriptive statistics, non-parametric tests, part-of-speech classification experiment and McNemar's test.|
+|`Amuzgo_NLP_corpus.ipynb`|Jupyter/Google Colab notebook with the full pipeline: integrity filters, Unicode NFC normalisation, category normalisation, export to CSV and JSONL, descriptive statistics, non-parametric tests, part-of-speech classification experiment and McNemar's test.|
 |`DATASHEET.md`|Datasheet describing the origin, composition, construction process, intended uses and limitations of the corpus (following Gebru et al., 2021).|
 |`README.md`|This file.|
 
@@ -20,14 +20,14 @@ This repository contains the Python code used to clean, normalise, structure, an
 
 Source work:
 
-> De Jesús García, M. Z. (2012). \\\*Diccionario ñòmndaá–ñòmtscō, amuzgo–español; ñòmtscō–ñòmndaá, español–amuzgo. Variante lingüística de Xochistlahuaca, Guerrero\\\*. Instituto Nacional de Lenguas Indígenas. https://site.inali.gob.mx/publicaciones/diccionario\\\_amuzgo.pdf
+> De Jesús García, M. Z. (2012). *Diccionario ñòmndaá–ñòmtscō, amuzgo–español; ñòmtscō–ñòmndaá, español–amuzgo. Variante lingüística de Xochistlahuaca, Guerrero*. Instituto Nacional de Lenguas Indígenas. https://site.inali.gob.mx/publicaciones/diccionario_amuzgo.pdf
 
 ## How to run the notebook
 
-1. Open `Amuzgo\\\_NLP\\\_corpus.ipynb` in Google Colab (**File → Upload notebook**) or in Jupyter.
+1. Open `Amuzgo_NLP_corpus.ipynb` in Google Colab (**File → Upload notebook**) or in Jupyter.
 2. Run all cells (**Runtime → Run all**).
-3. When prompted, upload the transcribed dictionary as an Excel file with three columns: `Español`, `Amuzgo` and `Categoría`. Outside Colab, place the file in the working directory as `diccionario\\\_amuzgo\\\_espanol.xlsx`.
-4. The notebook produces the corpus files (`corpus\\\_amuzgo\\\_espanol.csv`, `corpus\\\_amuzgo\\\_espanol.jsonl`), the tables and figures reported in the article, and a zip file with all results.
+3. When prompted, upload the transcribed dictionary as an Excel file with three columns: `Español`, `Amuzgo` and `Categoría`. Outside Colab, place the file in the working directory as `diccionario_amuzgo_espanol.xlsx`.
+4. The notebook produces the corpus files (`corpus_amuzgo_espanol.csv`, `corpus_amuzgo_espanol.jsonl`), the tables and figures reported in the article, and a zip file with all results.
 
 All random processes use a fixed seed (42), so results are reproducible.
 
